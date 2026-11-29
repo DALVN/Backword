@@ -1,0 +1,386 @@
+[
+  {
+    "word": "apple",
+    "normalizedAnswer": "APPLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "apple-noun-1",
+        "partOfSpeech": "noun",
+        "definition": "A round fruit that can be red, green, or yellow.",
+        "difficulty": 1,
+        "acceptedAnswers": ["APPLE"]
+      }
+    ]
+  },
+  {
+    "word": "house",
+    "normalizedAnswer": "HOUSE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "house-noun-1",
+        "partOfSpeech": "noun",
+        "definition": "A building where people live.",
+        "difficulty": 1,
+        "acceptedAnswers": ["HOUSE"]
+      }
+    ]
+  },
+  {
+    "word": "water",
+    "normalizedAnswer": "WATER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "water-noun-1",
+        "partOfSpeech": "noun",
+        "definition": "A clear liquid that people need to drink to survive.",
+        "difficulty": 1,
+        "acceptedAnswers": ["WATER"]
+      }
+    ]
+  },
+  {
+    "word": "hands-on",
+    "normalizedAnswer": "HANDSON",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "hands-on-adjective-1",
+        "partOfSpeech": "adjective",
+        "definition": "Involving active participation or practical experience.",
+        "difficulty": 2,
+        "acceptedAnswers": ["HANDSON"]
+      }
+    ]
+  },
+  {
+    "word": "on-the-job",
+    "normalizedAnswer": "ONTHEJOB",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "on-the-job-adjective-1",
+        "partOfSpeech": "adjective",
+        "definition": "Happening while someone is doing their work.",
+        "difficulty": 2,
+        "acceptedAnswers": ["ONTHEJOB"]
+      }
+    ]
+  },
+  {
+    "word": "meticulous",
+    "normalizedAnswer": "METICULOUS",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "meticulous-adjective-1",
+        "partOfSpeech": "adjective",
+        "definition": "Showing great attention to detail.",
+        "difficulty": 3,
+        "acceptedAnswers": ["METICULOUS"]
+      }
+    ]
+  },
+  {
+    "word": "book",
+    "normalizedAnswer": "BOOK",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "book-1",
+        "partOfSpeech": "noun",
+        "definition": "A set of pages with writing or pictures, usually held together inside a cover.",
+        "difficulty": 1,
+        "acceptedAnswers": ["BOOK"],
+        "examples": ["She reads a book every night."]
+      }
+    ]
+  },
+  {
+    "word": "chair",
+    "normalizedAnswer": "CHAIR",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "chair-1",
+        "partOfSpeech": "noun",
+        "definition": "A piece of furniture designed for one person to sit on.",
+        "difficulty": 1,
+        "acceptedAnswers": ["CHAIR"],
+        "examples": ["Please sit on this chair."]
+      }
+    ]
+  },
+  {
+    "word": "door",
+    "normalizedAnswer": "DOOR",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "door-1",
+        "partOfSpeech": "noun",
+        "definition": "A movable structure used to open or close an entrance to a room or building.",
+        "difficulty": 1,
+        "acceptedAnswers": ["DOOR"],
+        "examples": ["Please close the door."]
+      }
+    ]
+  },
+  {
+    "word": "friend",
+    "normalizedAnswer": "FRIEND",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "friend-1",
+        "partOfSpeech": "noun",
+        "definition": "A person you know well and like, and who likes you.",
+        "difficulty": 1,
+        "acceptedAnswers": ["FRIEND"],
+        "examples": ["Tom is my best friend."]
+      }
+    ]
+  },
+  {
+    "word": "garden",
+    "normalizedAnswer": "GARDEN",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "garden-1",
+        "partOfSpeech": "noun",
+        "definition": "An area of land where flowers, vegetables, or other plants are grown.",
+        "difficulty": 1,
+        "acceptedAnswers": ["GARDEN"],
+        "examples": ["My mother grows flowers in the garden."]
+      }
+    ]
+  },
+  {
+    "word": "school",
+    "normalizedAnswer": "SCHOOL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "school-1",
+        "partOfSpeech": "noun",
+        "definition": "A place where children or students go to learn.",
+        "difficulty": 1,
+        "acceptedAnswers": ["SCHOOL"],
+        "examples": ["The children walk to school."]
+      }
+    ]
+  },
+  {
+    "word": "table",
+    "normalizedAnswer": "TABLE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "table-1",
+        "partOfSpeech": "noun",
+        "definition": "A piece of furniture with a flat top and legs, used for eating or working.",
+        "difficulty": 1,
+        "acceptedAnswers": ["TABLE"],
+        "examples": ["Dinner is on the table."]
+      }
+    ]
+  },
+  {
+    "word": "tree",
+    "normalizedAnswer": "TREE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "tree-1",
+        "partOfSpeech": "noun",
+        "definition": "A tall plant with a trunk, branches, and leaves.",
+        "difficulty": 1,
+        "acceptedAnswers": ["TREE"],
+        "examples": ["A bird is sitting in the tree."]
+      }
+    ]
+  },
+  {
+    "word": "family",
+    "normalizedAnswer": "FAMILY",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "family-1",
+        "partOfSpeech": "noun",
+        "definition": "A group of people who are related to each other.",
+        "difficulty": 1,
+        "acceptedAnswers": ["FAMILY"],
+        "examples": ["My family lives in Vietnam."]
+      }
+    ]
+  },
+  {
+    "word": "food",
+    "normalizedAnswer": "FOOD",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "food-1",
+        "partOfSpeech": "noun",
+        "definition": "Something that people or animals eat to stay alive and healthy.",
+        "difficulty": 1,
+        "acceptedAnswers": ["FOOD"],
+        "examples": ["Rice is a common food in Vietnam."]
+      }
+    ]
+  },
+  {
+    "word": "morning",
+    "normalizedAnswer": "MORNING",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "morning-1",
+        "partOfSpeech": "noun",
+        "definition": "The early part of the day, from sunrise until around midday.",
+        "difficulty": 1,
+        "acceptedAnswers": ["MORNING"],
+        "examples": ["I drink coffee every morning."]
+      }
+    ]
+  },
+  {
+    "word": "river",
+    "normalizedAnswer": "RIVER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "river-1",
+        "partOfSpeech": "noun",
+        "definition": "A large natural stream of water that flows across land.",
+        "difficulty": 1,
+        "acceptedAnswers": ["RIVER"],
+        "examples": ["The river flows through the city."]
+      }
+    ]
+  },
+  {
+    "word": "bread",
+    "normalizedAnswer": "BREAD",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "bread-1",
+        "partOfSpeech": "noun",
+        "definition": "A type of food made from flour and water, usually baked.",
+        "difficulty": 1,
+        "acceptedAnswers": ["BREAD"],
+        "examples": ["I bought some fresh bread."]
+      }
+    ]
+  },
+  {
+    "word": "flower",
+    "normalizedAnswer": "FLOWER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "flower-1",
+        "partOfSpeech": "noun",
+        "definition": "The colorful part of a plant that produces seeds.",
+        "difficulty": 1,
+        "acceptedAnswers": ["FLOWER"],
+        "examples": ["She gave me a beautiful flower."]
+      }
+    ]
+  },
+  {
+    "word": "music",
+    "normalizedAnswer": "MUSIC",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "music-1",
+        "partOfSpeech": "noun",
+        "definition": "Sounds arranged in a way that people enjoy listening to.",
+        "difficulty": 1,
+        "acceptedAnswers": ["MUSIC"],
+        "examples": ["I listen to music while studying."]
+      }
+    ]
+  },
+  {
+    "word": "pencil",
+    "normalizedAnswer": "PENCIL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "pencil-1",
+        "partOfSpeech": "noun",
+        "definition": "A writing tool with a thin piece of graphite inside.",
+        "difficulty": 1,
+        "acceptedAnswers": ["PENCIL"],
+        "examples": ["Can I borrow your pencil?"]
+      }
+    ]
+  },
+  {
+    "word": "window",
+    "normalizedAnswer": "WINDOW",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "window-1",
+        "partOfSpeech": "noun",
+        "definition": "An opening in a wall with glass that lets in light and air.",
+        "difficulty": 1,
+        "acceptedAnswers": ["WINDOW"],
+        "examples": ["Please open the window."]
+      }
+    ]
+  },
+  {
+    "word": "picture",
+    "normalizedAnswer": "PICTURE",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "picture-1",
+        "partOfSpeech": "noun",
+        "definition": "An image or drawing that shows a person, place, or thing.",
+        "difficulty": 1,
+        "acceptedAnswers": ["PICTURE"],
+        "examples": ["This is a picture of my family."]
+      }
+    ]
+  },
+  {
+    "word": "animal",
+    "normalizedAnswer": "ANIMAL",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "animal-1",
+        "partOfSpeech": "noun",
+        "definition": "A living creature that can move and needs food to survive.",
+        "difficulty": 1,
+        "acceptedAnswers": ["ANIMAL"],
+        "examples": ["A dog is a friendly animal."]
+      }
+    ]
+  },
+  {
+    "word": "mother",
+    "normalizedAnswer": "MOTHER",
+    "spellingVariants": [],
+    "senses": [
+      {
+        "id": "mother-1",
+        "partOfSpeech": "noun",
+        "definition": "A female parent of a child.",
+        "difficulty": 1,
+        "acceptedAnswers": ["MOTHER"],
+        "examples": ["My mother is a teacher."]
+      }
+    ]
+  }
+]
